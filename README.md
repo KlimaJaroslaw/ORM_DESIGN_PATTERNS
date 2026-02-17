@@ -1,0 +1,2 @@
+# ORM_DESIGN_PATTERNS
+Projekt ORM C#
